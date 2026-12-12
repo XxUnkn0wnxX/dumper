@@ -143,3 +143,4 @@ frida-server-*-android-*
 tmp/
 .tmp/
 AGENTS.md
+/.graphify/
